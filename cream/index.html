@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cream: Envelope Budget Planner</title>
-<meta name="description" content="Envelope budgeting for iPhone and iPad. Split your paycheck into envelopes and see exactly what you can spend today. No account, no bank login, no ads.">
-<meta name="theme-color" content="#f7f2e8" media="(prefers-color-scheme: light)">
+<meta name="description" content="Envelope budgeting for iPhone, iPad and iPhone Duo. See exactly what you can spend today, on your own or in a budget you share. No account, no bank login, no ads.">
+<meta name="theme-color" content="#fbf8f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#07110f" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cream: Envelope Budget Planner">
-<meta property="og:description" content="Split your paycheck into envelopes and see exactly what you can spend today. No account. No bank login. No ads.">
+<meta property="og:description" content="See exactly what you can spend today, on your own or in a budget you share. No account. No bank login. No ads.">
 <meta property="og:url" content="https://gagehansberry.github.io/cream/">
 <meta property="og:image" content="https://gagehansberry.github.io/cream/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -27,50 +27,47 @@
     <a class="brand" href="./"><img src="assets/icon-512.png" alt="">Cream</a>
     <nav aria-label="Page">
       <ul>
-        <li class="optional"><a href="#try">Try it</a></li>
+        <li class="optional"><a href="#together">Together</a></li>
         <li class="optional"><a href="#features">Features</a></li>
-        <li><a href="#privacy">Privacy</a></li>
+        <li class="optional"><a href="#privacy">Privacy</a></li>
         <li><a href="#pricing">Pricing</a></li>
-        <li><a href="support/">Support</a></li>
+        <li class="narrow-hide"><a href="support/">Support</a></li>
       </ul>
     </nav>
+    <a class="nav-cta" href="#get">Get Cream</a>
   </div>
 </header>
 
 <main>
 
+<!-- Hero -->
 <section class="hero">
-  <div class="rings" aria-hidden="true">
-    <svg width="760" height="760" viewBox="0 0 100 100" style="right:-260px;top:-220px"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="9"/></svg>
-    <svg width="520" height="520" viewBox="0 0 100 100" style="left:-240px;bottom:-200px"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="9"/></svg>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap center">
+    <a class="new" href="#together"><b>Coming soon</b> Budget on your own, or together →</a>
+    <h1>Know what you can<br class="wide-only"> spend <em>today</em>.</h1>
+    <p class="lead">Cream splits your paycheck into envelopes, sets your bills aside, and gives you one number every day: what's left to spend. On your own, or with the people you share money with.</p>
+    <div class="cta">
+      <span class="btn solid">Coming soon to the App Store</span>
+      <a class="btn ghost" href="#try">See your number ↓</a>
+    </div>
+    <ul class="trust">
+      <li>No account</li><li>No bank login</li><li>No ads</li><li>No subscription</li>
+    </ul>
   </div>
-  <div class="wrap">
-    <div>
-      <p class="eyebrow">Envelope budgeting for iPhone and iPad</p>
-      <h1>Budget with envelopes. <span>Know what you can spend today.</span></h1>
-      <p class="lead">Split your paycheck into envelopes, log what you spend, and check one number each day: what's left to spend. Your bills are already set aside.</p>
-      <div class="cta">
-        <span class="pill solid">Coming soon to the App Store</span>
-        <a class="pill ghost" href="#try">Try the daily number ↓</a>
-      </div>
-      <ul class="trust">
-        <li>No account</li>
-        <li>No bank login</li>
-        <li>No ads</li>
-      </ul>
-    </div>
-    <div class="hero-video">
-      <video src="assets/preview.mp4" poster="assets/preview-poster.jpg" autoplay muted loop playsinline preload="metadata" width="590" height="1280"
-        aria-label="Cream in use: Budgets, category history, upcoming bills, the retirement calculator and net worth"></video>
-    </div>
+  <div class="hero-stage" aria-label="Cream on iPhone">
+    <div class="device side left"><img src="assets/shared.webp" alt="A shared budget called Household, each person's purchases in their own color" width="660" height="1435"></div>
+    <div class="device main"><img src="assets/budgets.webp" alt="Cream's Budgets screen: $285.13 left to spend per day, and a gauge of the month" width="660" height="1435"></div>
+    <div class="device side right"><img src="assets/plum-dark.webp" alt="The Budgets screen in the Plum style, dark" width="660" height="1435"></div>
   </div>
 </section>
 
-<section id="try" class="alt">
+<!-- The number, and the demo -->
+<section id="try" class="number">
   <div class="wrap center">
-    <p class="eyebrow reveal">Try it right here</p>
-    <h2 class="reveal">What can you spend today?</h2>
-    <p class="lead reveal">This is the number Cream keeps for you. Change anything and watch it move. It all runs on this page; nothing you type is sent anywhere.</p>
+    <p class="eyebrow reveal">The daily number</p>
+    <h2 class="reveal">One number. Every morning.</h2>
+    <p class="lead reveal">Not a pie chart. Not a spreadsheet. Just what you can spend today, with every bill still due already set aside. Try it: change anything and watch it move. It runs right here, and nothing you type leaves this page.</p>
 
     <form id="demo" class="demo reveal" autocomplete="off">
       <div class="inputs">
@@ -115,14 +112,120 @@
   </div>
 </section>
 
-<section>
+<!-- Budget together -->
+<section id="together" class="together">
+  <div class="wrap">
+    <div class="together-grid">
+      <div class="copy">
+        <p class="eyebrow reveal">Shared budgets</p>
+        <h2 class="reveal">Budget together.</h2>
+        <p class="lead reveal">Share a budget with a partner, your roommates or the friends on a trip. Everyone adds what they spend from their own iPhone, and everyone sees the same numbers.</p>
+        <ul class="points">
+          <li class="reveal"><b>Invite in Messages.</b> Only the people you invite can join.</li>
+          <li class="reveal"><b>See who paid.</b> Each person's purchases carry their own color.</li>
+          <li class="reveal"><b>Settle up without the math.</b> Cream works out who owes whom.</li>
+          <li class="reveal"><b>Kept in its own place.</b> A shared budget never mixes with yours.</li>
+        </ul>
+      </div>
+      <div class="together-stage reveal">
+        <div class="device back"><img src="assets/shared-list.webp" alt="Two shared budgets: Household with Alex, and Beach trip with Sam" width="660" height="1435" loading="lazy"></div>
+        <div class="device front"><img src="assets/shared.webp" alt="Household: transactions marked Paid by You and Paid by Alex" width="660" height="1435" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="uses">
+      <div class="reveal"><span class="tag">Couples</span><p>One plan for the money you share, with envelopes for rent, groceries and nights out.</p></div>
+      <div class="reveal"><span class="tag">Roommates</span><p>A running list of shared costs, and exactly who owes whom at the end of the month.</p></div>
+      <div class="reveal"><span class="tag">Trips</span><p>The rental, the gas, the dinners. Split as you go, settled before you're home.</p></div>
+    </div>
+    <p class="fine reveal">Sharing is free. Who Owes and Settle Up are part of Cream Plus. Everyone in a shared budget uses Cream and their own iCloud account.</p>
+  </div>
+</section>
+
+<!-- Features: bento -->
+<section id="features" class="features">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow reveal">Everything a budget needs</p>
+      <h2 class="reveal">And nothing it doesn't.</h2>
+    </div>
+    <div class="bento">
+      <article class="tile t-plan reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Envelopes</p>
+          <h3>Give your paycheck a plan.</h3>
+          <p>Set what you expect to earn, fill an envelope for each category, and move money between them in one step when life happens.</p>
+        </div>
+        <div class="peek"><div class="device"><img src="assets/budgets.webp" alt="Budgets: the per-day number and a gauge of the month" width="660" height="1435" loading="lazy"></div></div>
+      </article>
+      <article class="tile t-bills reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Bills</p>
+          <h3>See every bill before it's due.</h3>
+          <p>Add rent, phone and streaming once. They show up ahead of time, add themselves on the day, and can remind you before they're due.</p>
+        </div>
+        <div class="peek"><div class="device"><img src="assets/transactions.webp" alt="Transactions with bills marked Coming Up" width="660" height="1435" loading="lazy"></div></div>
+      </article>
+      <article class="tile t-quick reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Fast</p>
+          <h3>Log it in a few taps.</h3>
+          <p>Or just ask Siri. Split one receipt across envelopes, and find anything by name, category or amount.</p>
+          <div class="chips" aria-hidden="true"><span>Siri</span><span>Split</span><span>Search</span></div>
+        </div>
+      </article>
+      <article class="tile t-insights reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Insights</p>
+          <h3>Spot the category that's creeping up.</h3>
+          <p>When you spent, where it went, and how this month compares with last month by this day.</p>
+        </div>
+        <div class="peek"><div class="device"><img src="assets/category.webp" alt="Groceries: spending by day and over past months" width="660" height="1435" loading="lazy"></div></div>
+      </article>
+      <article class="tile t-goals reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Goals</p>
+          <h3>Save for what matters.</h3>
+          <p>A trip, a car, a cushion for rainy days: give it a target and a date, and Cream shows what to put in each month.</p>
+          <div class="chips" aria-hidden="true"><span>Set aside from each paycheck</span><span>Pay yourself a steady amount</span><span>Leftovers into a goal</span></div>
+        </div>
+      </article>
+      <article class="tile t-import reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">Less typing</p>
+          <h3>Bring in what you already have.</h3>
+          <p>Import the file your bank lets you download (CSV or OFX), or a screenshot of your bank's app. Everything lands on a list for you to check first.</p>
+          <p class="aside"><b>Once a week,</b> on the day you pick: a short note on where the week went.</p>
+        </div>
+      </article>
+      <article class="tile t-future reveal">
+        <div class="tile-copy">
+          <p class="eyebrow">More than a budget</p>
+          <h3>Net worth and retirement, on your numbers.</h3>
+          <p>Watch your balances grow, and see how your savings hold up across a thousand simulated retirements. Mortgage, debt payoff and savings calculators too.</p>
+        </div>
+        <div class="peek two">
+          <div class="device"><img src="assets/networth.webp" alt="Net Worth with a rising line" width="660" height="1435" loading="lazy"></div>
+          <div class="device"><img src="assets/willitlast.webp" alt="Will It Last? retirement calculator" width="660" height="1435" loading="lazy"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Styles -->
+<section class="styles-section">
   <div class="wrap center">
-    <p class="eyebrow reveal">Light &amp; dark</p>
-    <h2 class="reveal">Light or dark, it's all Cream.</h2>
-    <p class="lead reveal">Warm cream by day, deep teal-black by night. Drag to compare.</p>
+    <p class="eyebrow reveal">Styles</p>
+    <h2 class="reveal">Your budget, your colors.</h2>
+    <p class="lead reveal">Warm Cream, deep Plum, or Apple's classic look, each in light and dark. Pick one, then drag to compare.</p>
+    <div class="styles reveal" role="group" aria-label="Style">
+      <button type="button" aria-pressed="true" data-light="assets/budgets.webp" data-dark="assets/budgets-dark.webp" data-name="Cream">Cream</button>
+      <button type="button" aria-pressed="false" data-light="assets/plum.webp" data-dark="assets/plum-dark.webp" data-name="Plum">Plum</button>
+      <button type="button" aria-pressed="false" data-light="assets/classic.webp" data-dark="assets/classic-dark.webp" data-name="Classic">Classic</button>
+    </div>
     <div class="compare reveal">
-      <img src="assets/budgets.webp" alt="Cream's Budgets screen in light mode" width="660" height="1434">
-      <img class="dark" src="assets/budgets-dark.webp" alt="The same screen in dark mode" width="660" height="1434">
+      <img class="light" src="assets/budgets.webp" alt="Cream's Budgets screen in light mode" width="660" height="1435">
+      <img class="dark" src="assets/budgets-dark.webp" alt="The same screen in dark mode" width="660" height="1435">
       <div class="handle" aria-hidden="true"></div>
       <label class="sr-only" for="compare-range">Reveal dark mode</label>
       <input id="compare-range" type="range" min="0" max="100" value="50">
@@ -131,89 +234,48 @@
   </div>
 </section>
 
-<section id="features" class="alt">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow reveal">Features</p>
-      <h2 class="reveal">Everything a budget needs. Nothing it doesn't.</h2>
-    </div>
-
-    <div class="feature">
-      <div class="copy reveal">
-        <p class="eyebrow">Envelopes</p>
-        <h3>Give your paycheck a plan.</h3>
-        <p>Set what you expect to earn, fill an envelope for each category, and Cream turns it into one daily number.</p>
-        <ul>
-          <li>Over in one envelope? Move money from another in one step</li>
-          <li>Bills still due are set aside before you see what's free</li>
-          <li>One gauge shows the whole month at a glance</li>
-        </ul>
-      </div>
-      <div class="reveal"><div class="phone"><img src="assets/budgets.webp" alt="Budgets screen with the per-day number and the gauge" width="660" height="1434" loading="lazy"><img class="callout" style="top:27%" src="assets/callout-budgets.webp" alt="" loading="lazy"></div></div>
-    </div>
-
-    <div class="feature flip">
-      <div class="copy reveal">
-        <p class="eyebrow">Bills</p>
-        <h3>See every bill before it's due.</h3>
-        <p>Rent, phone, streaming: add them once and they show up ahead of time, then add themselves on the day.</p>
-        <ul>
-          <li>Log spending in a few taps, or just tell Siri</li>
-          <li>Split a purchase across envelopes</li>
-          <li>Search by name, category or amount</li>
-        </ul>
-      </div>
-      <div class="reveal"><div class="phone"><img src="assets/transactions.webp" alt="Transactions with upcoming bills marked Pending" width="660" height="1434" loading="lazy"></div></div>
-    </div>
-
-    <div class="feature">
-      <div class="copy reveal">
-        <p class="eyebrow">Insights</p>
-        <h3>See where your money goes.</h3>
-        <p>When you spent, where it went, what cost the most, and how this month compares with last month by this day.</p>
-        <ul>
-          <li>Every envelope, month after month</li>
-          <li>Recurring bills kept apart from everyday spending</li>
-        </ul>
-      </div>
-      <div class="reveal"><div class="phone"><img src="assets/category.webp" alt="One category's spending by day and over past months" width="660" height="1434" loading="lazy"><img class="callout" style="top:74%" src="assets/callout-category.webp" alt="" loading="lazy"></div></div>
-    </div>
-
-    <div class="feature flip">
-      <div class="copy reveal">
-        <p class="eyebrow">More than a budget</p>
-        <h3>Net worth and retirement, on your numbers.</h3>
-        <p>Track your balances over time, and see how your savings hold up across a thousand simulated retirements. Mortgage, debt payoff, interest, savings goal and split-the-bill calculators too.</p>
-      </div>
-      <div class="reveal pair">
-        <div class="phone"><img src="assets/networth.webp" alt="Net Worth with a rising line" width="660" height="1434" loading="lazy"></div>
-        <div class="phone"><img src="assets/willitlast.webp" alt="Will It Last? retirement calculator" width="660" height="1434" loading="lazy"></div>
-      </div>
+<!-- Every screen -->
+<section class="screens">
+  <div class="wrap center">
+    <p class="eyebrow reveal">iPhone · iPad · iPhone Duo</p>
+    <h2 class="reveal">Made for every screen.</h2>
+    <p class="lead reveal">On iPad, your month sits beside your insights. On iPhone Duo, open and held sideways, Cream opens like a book: two pages, one either side of the fold. Turn on iCloud sync and they all stay the same.</p>
+    <div class="devices">
+      <figure class="reveal"><div class="slab"><img src="assets/ipad-budgets.webp" alt="Cream on iPad: Budgets beside Spending Insights" width="1100" height="1467" loading="lazy"></div><figcaption>iPad</figcaption></figure>
+      <figure class="reveal"><div class="slab wide"><img src="assets/duo-budgets.webp" alt="Cream on iPhone Duo, open: Budgets on one page, Spending Insights on the other" width="1300" height="915" loading="lazy"></div><figcaption>iPhone Duo, open and sideways</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="privacy">
-  <div class="wrap center">
-    <p class="eyebrow reveal">Private by design</p>
-    <h2 class="reveal">What Cream doesn't do.</h2>
-    <ul class="nots">
-      <li><span>Ask for your bank login</span></li>
-      <li><span>Make you create an account</span></li>
-      <li><span>Show you ads</span></li>
-      <li><span>Track what you do</span></li>
-      <li><span>Send your numbers to us</span></li>
-    </ul>
+<!-- Privacy -->
+<section id="privacy" class="privacy">
+  <div class="wrap">
+    <div class="privacy-grid">
+      <div>
+        <p class="eyebrow reveal">Private by design</p>
+        <h2 class="reveal">What Cream<br>doesn't do.</h2>
+        <p class="lead reveal">Your money is nobody's business model. Cream has no servers of its own and no accounts, and it never sells your data.</p>
+      </div>
+      <ul class="nots">
+        <li><span>Ask for your bank login</span></li>
+        <li><span>Make you create an account</span></li>
+        <li><span>Show you ads</span></li>
+        <li><span>Track what you do</span></li>
+        <li><span>Send your numbers to us</span></li>
+      </ul>
+    </div>
     <div class="does">
-      <div class="reveal"><h3>On your device</h3><p>Your budget lives on your iPhone or iPad, protected by your passcode.</p></div>
-      <div class="reveal"><h3>Your iCloud, if you want</h3><p>Turn on iCloud sync and your devices stay the same, through your own private iCloud. It's off until you turn it on.</p></div>
+      <div class="reveal"><h3>On your device</h3><p>Your own budget lives on your iPhone or iPad, protected by your passcode.</p></div>
+      <div class="reveal"><h3>Your iCloud, if you want</h3><p>Sync your devices through your own private iCloud. It's off until you turn it on.</p></div>
+      <div class="reveal"><h3>Shared only with who you invite</h3><p>A shared budget goes to the people you invite, through Apple's iCloud. Not to us, and not to anyone a link is forwarded to.</p></div>
       <div class="reveal"><h3>Yours to take</h3><p>Export everything to a file whenever you like. Nothing you enter is ever locked away.</p></div>
     </div>
-    <p class="note" style="margin-top:28px">Read the full <a href="privacy/">privacy policy</a>.</p>
+    <p class="fine reveal">Read the full <a href="privacy/">privacy policy</a>.</p>
   </div>
 </section>
 
-<section id="pricing" class="alt">
+<!-- Pricing -->
+<section id="pricing" class="pricing">
   <div class="wrap center">
     <p class="eyebrow reveal">Pricing</p>
     <h2 class="reveal">Free to start. Plus is yours to keep.</h2>
@@ -227,38 +289,57 @@
           <li>Transactions: add, edit, split and search</li>
           <li>Categories, Siri and Spotlight</li>
           <li>iCloud sync between your devices</li>
+          <li>Shared budgets: create, invite, join</li>
+          <li>Your weekly note</li>
           <li>Export and import</li>
         </ul>
       </div>
       <div class="plan plus reveal">
         <h3>Cream Plus</h3>
-        <p class="price">$9.99 once</p>
+        <p class="price">$9.99 <small>once</small></p>
         <p class="sub">Free for 45 days · Shared with Family Sharing</p>
         <ul>
           <li>Envelope budgets and your daily spending number</li>
           <li>Spending Insights and envelope history</li>
-          <li>Recurring bills and paychecks</li>
+          <li>Goals, set-asides and paying yourself</li>
+          <li>Recurring bills, paychecks and bill reminders</li>
+          <li>Who Owes and Settle Up in shared budgets</li>
           <li>Every calculator, including retirement</li>
           <li>Net Worth</li>
           <li>Quick Add and Ask, with Apple Intelligence</li>
-          <li>Add transactions from a screenshot</li>
+          <li>Import from a screenshot or your bank's file</li>
         </ul>
       </div>
     </div>
-    <p class="note" style="margin-top:18px">US price. Skip Plus and your transactions stay free, and everything you entered stays yours to read and export.</p>
+    <p class="fine">US price. Skip Plus and your transactions stay free, and everything you entered stays yours to read and export. In a shared budget, Plus is per person, or one purchase for an Apple Family.</p>
   </div>
 </section>
 
-<section>
+<!-- FAQ -->
+<section class="questions">
   <div class="wrap center">
     <h2 class="reveal">Questions</h2>
     <div class="faq">
-      <details><summary>Does Cream connect to my bank?</summary><p>No. You type in or import what you spend, and Cream never asks for a bank login or account number. It can read a screenshot of your bank's app and put the purchases on a list for you to check first.</p></details>
+      <details><summary>Does Cream connect to my bank?</summary><p>No. You type in or import what you spend, and Cream never asks for a bank login or account number. It can read a screenshot of your bank's app, or a file you download from your bank (CSV or OFX), and put the purchases on a list for you to check first.</p></details>
       <details><summary>What happens when the free trial ends?</summary><p>Adding and changing transactions stays free, and everything you entered stays to read and export. Budgets show where things stood the day the trial ended, and recurring bills pause until you buy Plus, when any missed ones are added.</p></details>
-      <details><summary>Does it work on iPad?</summary><p>Yes, on iPhone and iPad. With iCloud sync on, both stay the same.</p></details>
+      <details><summary>How does a shared budget work?</summary><p>Tell Cream you share costs when you set it up, or turn on Shared Budgets in Settings. Then make one in the Shared tab and invite people in Messages. Everyone adds what they spend from their own iPhone or iPad, and each person's purchases are marked in their own color. Only people you invite can join.</p></details>
+      <details><summary>Can Cream help me save?</summary><p>Yes. Make a goal with a target and a date, set aside part of each paycheck for it, or move what's left at the end of the month straight in. If your pay comes in lumps, Cream can pay you a steady amount from it instead. Goals are part of Cream Plus.</p></details>
+      <details><summary>Does everyone need Cream?</summary><p>Yes. Everyone in a shared budget uses Cream on their own iPhone or iPad, signed in to their own iCloud. Sharing is free; Who Owes and Settle Up are part of Cream Plus.</p></details>
+      <details><summary>Can I leave a shared budget, or remove someone?</summary><p>Yes. Anyone can leave, and keeps a read-only copy of what was there. The person who made it can remove people, or make them View Only.</p></details>
+      <details><summary>Does it work on iPad and iPhone Duo?</summary><p>Yes. On iPad, and on iPhone Duo open and held sideways, Cream shows two columns: on the Duo, one either side of the fold. With iCloud sync on, all your devices stay the same.</p></details>
       <details><summary>Is this financial advice?</summary><p>No. Cream does arithmetic on the numbers you give it. It doesn't recommend products, move money, or tell you what to do.</p></details>
     </div>
-    <p class="note" style="margin-top:20px">More answers on the <a href="support/">support page</a>.</p>
+    <p class="fine">More answers on the <a href="support/">support page</a>.</p>
+  </div>
+</section>
+
+<!-- Closing -->
+<section id="get" class="closing">
+  <div class="wrap center">
+    <img class="closing-icon reveal" src="assets/icon-512.png" alt="" width="112" height="112">
+    <h2 class="reveal">Know what you can spend today.</h2>
+    <p class="lead reveal">On your own, or together. No account, no bank login, no ads.</p>
+    <div class="cta reveal"><span class="btn light">Coming soon to the App Store</span></div>
   </div>
 </section>
 

@@ -16,9 +16,6 @@
   });
   document.querySelectorAll(".nots li span").forEach(function (s, i) { s.style.transitionDelay = 0.25 + i * 0.18 + "s"; });
 
-  // Hero video: respect reduced motion by not autoplaying.
-  var video = document.querySelector(".hero-video video");
-  if (video && reduceMotion) { video.removeAttribute("autoplay"); video.pause(); video.setAttribute("controls", ""); }
 
   // "Try the daily number": the same arithmetic as the app's
   // Left to Spend, Per Day: (expected income - spent - bills still due) / days left, counting today.
@@ -90,5 +87,18 @@
     };
     range.addEventListener("input", function () { set(range.value); });
     set(range.value);
+
+    // Style switcher: swaps both screens, keeps the slider where it is.
+    var light = compare.querySelector(".light");
+    document.querySelectorAll(".styles button").forEach(function (button, i, all) {
+      button.addEventListener("click", function () {
+        all.forEach(function (b) { b.setAttribute("aria-pressed", String(b === button)); });
+        var name = button.getAttribute("data-name");
+        light.src = button.getAttribute("data-light");
+        light.alt = name + " style, light: the Budgets screen";
+        dark.src = button.getAttribute("data-dark");
+        dark.alt = "The same screen in " + name + ", dark";
+      });
+    });
   }
 })();
