@@ -10,6 +10,7 @@ at [gagehansberry.github.io](https://gagehansberry.github.io).
 | Cream ([product page](https://gagehansberry.github.io/cream/)) | [cream/privacy](https://gagehansberry.github.io/cream/privacy/) | [cream/support](https://gagehansberry.github.io/cream/support/) |
 | Clicker | [tv-remote/privacy](https://gagehansberry.github.io/tv-remote/privacy/) | [tv-remote/support](https://gagehansberry.github.io/tv-remote/support/) |
 | Sanitize | [clean-share/privacy](https://gagehansberry.github.io/clean-share/privacy/) | [clean-share/support](https://gagehansberry.github.io/clean-share/support/) |
+| Toolchest ([product page](https://gagehansberry.github.io/toolchest/)) | [toolchest/privacy](https://gagehansberry.github.io/toolchest/privacy/) | [toolchest/support](https://gagehansberry.github.io/toolchest/support/) |
 
 ## Structure
 
@@ -20,6 +21,7 @@ assets/icons/         app icons for the home page
 <app>/privacy/        the app's privacy policy
 <app>/support/        the app's support page
 cream/                Cream's product page (index.html, cream.css, cream.js, assets/)
+toolchest/            Toolchest's page (index.html, toolchest.css, assets/)
 ```
 
 The pages load nothing from other sites: no analytics, cookies, web fonts or

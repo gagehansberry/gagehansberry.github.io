@@ -1,0 +1,86 @@
+/* Toolchest's pages, in the app's own "Quiet, warmed" palette: plaster,
+   graphite and one spruce green. System fonts only: no web fonts, no
+   third-party files, nothing loaded from anywhere else. */
+:root {
+  --plaster: #f3f1ed;
+  --ground: #e8e5e0;
+  --far: #d9d4cc;
+  --paper: #fcfaf6;
+  --ink: #1f1b17;
+  --muted: #5b544c;
+  --spruce: #2e6a5d;
+  --shadow: 0 1px 1px rgba(31, 27, 23, .06), 0 14px 34px -14px rgba(31, 27, 23, .18);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --plaster: #1f1c19;
+    --ground: #1a1815;
+    --far: #3a352f;
+    --paper: #2a2622;
+    --ink: #efeae3;
+    --muted: #ada59a;
+    --spruce: #86c3b1;
+    --shadow: 0 1px 1px rgba(0, 0, 0, .3), 0 14px 34px -14px rgba(0, 0, 0, .55);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--plaster);
+  color: var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.6rem 4rem; }
+h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif; letter-spacing: -.01em; }
+h1 { font-size: 2.1rem; line-height: 1.15; font-weight: 650; margin: 0 0 .35rem; }
+h2 { font-size: 1.2rem; font-weight: 650; margin: 2.4rem 0 .5rem; }
+h3 { font-size: 1.02rem; font-weight: 650; margin: 1.6rem 0 .3rem; }
+p, li { margin: .5rem 0; }
+ul { padding-left: 1.25rem; }
+strong { font-weight: 650; }
+/* Links are graphite with a spruce underline: in the app, spruce is never
+   a link or a button, only the one thing that changes. */
+a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--spruce); text-decoration-thickness: 1.5px; text-underline-offset: .18em; }
+a:hover { color: var(--spruce); }
+a:focus-visible { outline: 2px solid var(--spruce); outline-offset: 2px; border-radius: 3px; }
+.meta { color: var(--muted); margin-bottom: 2rem; }
+
+.brand { display: flex; align-items: center; gap: 12px; margin: 0 0 2rem; text-decoration: none; font-weight: 650; }
+.brand img { width: 36px; height: 36px; border-radius: 22%; }
+
+/* The one sheet of paper on a page: the summary. */
+.summary {
+  background: var(--paper);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: .4rem 1.3rem;
+  margin: 1.5rem 0 2rem;
+  border-left: 4px solid var(--spruce);
+}
+
+/* Itemized network uses. */
+.uses { list-style: none; padding: 0; }
+.uses li { border-top: 1px solid var(--far); padding: .8rem 0; margin: 0; }
+.uses li:last-child { border-bottom: 1px solid var(--far); }
+
+.faq h3 { margin-top: 1.8rem; }
+.faq p { margin-top: .2rem; }
+
+/* Landing page */
+.hero { padding-top: 1rem; }
+.hero img { width: 96px; height: 96px; border-radius: 22%; box-shadow: var(--shadow); }
+.hero h1 { font-size: clamp(2.4rem, 7vw, 3.4rem); margin-top: 1.4rem; }
+.lead { font-size: 1.2rem; color: var(--muted); margin: .4rem 0 1.6rem; }
+.soon { display: inline-block; padding: .55rem 1.2rem; border-radius: 999px; background: var(--ink); color: var(--plaster); font-weight: 600; font-size: .95rem; }
+.groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 1rem 0 0; }
+.groups li { background: var(--paper); border-radius: 14px; box-shadow: var(--shadow); padding: .8rem 1rem; margin: 0; }
+.groups + p { margin-top: 1.2rem; }
+.groups b { display: block; font-weight: 650; }
+.groups span { color: var(--muted); font-size: .92rem; line-height: 1.4; display: block; margin-top: .15rem; }
+
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--far); color: var(--muted); font-size: .9rem; }
+footer p { margin: .3rem 0; }
+footer a { color: var(--muted); }
